@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <report id="report_work_order_id"
+                string="Print Work Order"
+                model="work.order"
+                report_type="qweb-pdf"
+                name="booking_order_MOHNURHIDAYATUSHSHODIQ_25092025.report_work_order_template"
+        />
+    </data>
+</odoo>

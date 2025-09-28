@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    
+    <record id="view_work_order_cancel_wizard" model="ir.ui.view">
+        <field name="name">work.order.cancel.wizard.form</field>
+        <field name="model">work.order.cancel.wizard</field>
+        <field name="arch" type="xml">
+            <form string="cancel work order">
+                <group>
+                    <field name="reason"/>
+                </group>
+                <footer>
+                    <button string="confirm" type="object" name="action_confirm_cancel" class="btn-primary"/>
+                    <button string="close" special="cancel" class="btn-default"/>
+                </footer>
+            </form>
+        </field>
+    </record> 
+
+    <record id="action_work_order_cancel" model="ir.actions.act_window">
+        <field name="name">Cancel Work Order</field>
+        <field name="res_model">work.order.cancel.wizard</field>
+        <field name="view_type">form</field>
+        <field name="view_mode">form</field>
+        <field name="target">new</field>
+    </record>
+
+</odoo>

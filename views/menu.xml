@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <menuitem id="main_booking_root"
+     name="Booking Order"
+     parent="sales_team.menu_base_partner"
+     sequence="5"/>
+
+    <menuitem id="service_team"
+     name="Service Team"
+     parent="main_booking_root"
+     sequence="3"
+     action="service_team_action"/>
+     
+
+    <menuitem id="booking_order"
+     name="Booking Order"
+     parent="main_booking_root"
+     sequence="1"
+     action="booking_order_action"
+     />
+
+    <menuitem id="work_order"
+     name="Work Order"
+     parent="main_booking_root"
+     sequence="2"
+     action="work_order_action"/>
+</odoo>
